@@ -4,6 +4,9 @@ import { Layout } from './components/Layout';
 import Home from './screens/Home';
 import Login from './screens/Login';
 import NotFound from './screens/NotFound';
+import Play from './screens/Play';
+import Results from './screens/Results';
+import SoloSetup from './screens/SoloSetup';
 import Placeholder from './screens/Placeholder';
 import { strings } from './strings';
 
@@ -12,11 +15,11 @@ export const routes = [
     element: <Layout />,
     children: [
       { path: '/', element: <Home /> },
-      { path: '/setup/solo', element: <Placeholder title={strings.crumbs.soloSetup} /> },
+      { path: '/setup/solo', element: <SoloSetup /> },
       { path: '/setup/team', element: <Placeholder title={strings.crumbs.teamSetup} /> },
       { path: '/create', element: <Placeholder title={strings.crumbs.create} /> },
-      { path: '/play', element: <Placeholder title={strings.crumbs.play} /> },
-      { path: '/results', element: <Placeholder title={strings.crumbs.results} /> },
+      { path: '/play', element: <Play /> },
+      { path: '/results', element: <Results /> },
       { path: '/how-to-play', element: <Placeholder title={strings.crumbs.help} /> },
       { path: '/login', element: <Login /> },
       { path: '*', element: <NotFound /> },

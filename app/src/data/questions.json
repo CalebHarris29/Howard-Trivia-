@@ -1,0 +1,506 @@
+[
+  {
+    "id": "events-easy-1",
+    "category": "Events",
+    "difficulty": "easy",
+    "text": "In what year was Howard University founded?",
+    "options": {
+      "A": "1857",
+      "B": "1867",
+      "C": "1877",
+      "D": "1887"
+    },
+    "correct": "B",
+    "factTopic": "Howard University"
+  },
+  {
+    "id": "events-easy-2",
+    "category": "Events",
+    "difficulty": "easy",
+    "text": "What is the name of Howard's yearly celebration that brings alumni back to campus?",
+    "options": {
+      "A": "Commencement",
+      "B": "Convocation",
+      "C": "Homecoming",
+      "D": "Orientation"
+    },
+    "correct": "C",
+    "factTopic": "Homecoming"
+  },
+  {
+    "id": "events-easy-3",
+    "category": "Events",
+    "difficulty": "easy",
+    "text": "Howard University was chartered in 1867 by which body?",
+    "options": {
+      "A": "The U.S. Supreme Court",
+      "B": "The State of Maryland",
+      "C": "The United States Congress",
+      "D": "The city of Baltimore"
+    },
+    "correct": "C",
+    "factTopic": "Howard University"
+  },
+  {
+    "id": "events-medium-1",
+    "category": "Events",
+    "difficulty": "medium",
+    "text": "YardFest, an outdoor concert on the Yard, is part of which Howard tradition?",
+    "options": {
+      "A": "Charter Day",
+      "B": "Homecoming",
+      "C": "Spring Break",
+      "D": "Commencement"
+    },
+    "correct": "B",
+    "factTopic": "Homecoming"
+  },
+  {
+    "id": "events-medium-2",
+    "category": "Events",
+    "difficulty": "medium",
+    "text": "In what year was Alpha Kappa Alpha Sorority founded at Howard?",
+    "options": {
+      "A": "1908",
+      "B": "1911",
+      "C": "1913",
+      "D": "1920"
+    },
+    "correct": "A",
+    "factTopic": "Alpha Kappa Alpha"
+  },
+  {
+    "id": "events-medium-3",
+    "category": "Events",
+    "difficulty": "medium",
+    "text": "In what year was Omega Psi Phi Fraternity founded at Howard?",
+    "options": {
+      "A": "1906",
+      "B": "1908",
+      "C": "1911",
+      "D": "1914"
+    },
+    "correct": "C",
+    "factTopic": "Omega Psi Phi"
+  },
+  {
+    "id": "events-hard-1",
+    "category": "Events",
+    "difficulty": "hard",
+    "text": "In what year was Delta Sigma Theta Sorority founded at Howard?",
+    "options": {
+      "A": "1905",
+      "B": "1908",
+      "C": "1920",
+      "D": "1913"
+    },
+    "correct": "D",
+    "factTopic": "Delta Sigma Theta"
+  },
+  {
+    "id": "events-hard-2",
+    "category": "Events",
+    "difficulty": "hard",
+    "text": "In what year was Phi Beta Sigma Fraternity founded at Howard?",
+    "options": {
+      "A": "1914",
+      "B": "1916",
+      "C": "1918",
+      "D": "1922"
+    },
+    "correct": "A",
+    "factTopic": "Phi Beta Sigma"
+  },
+  {
+    "id": "events-hard-3",
+    "category": "Events",
+    "difficulty": "hard",
+    "text": "In what year was Zeta Phi Beta Sorority founded at Howard?",
+    "options": {
+      "A": "1913",
+      "B": "1920",
+      "C": "1925",
+      "D": "1930"
+    },
+    "correct": "B",
+    "factTopic": "Zeta Phi Beta"
+  },
+  {
+    "id": "people-easy-1",
+    "category": "People",
+    "difficulty": "easy",
+    "text": "Howard University is named after which Union Army general?",
+    "options": {
+      "A": "Ulysses S. Grant",
+      "B": "Oliver Otis Howard",
+      "C": "William T. Sherman",
+      "D": "George Meade"
+    },
+    "correct": "B",
+    "factTopic": "Oliver Otis Howard"
+  },
+  {
+    "id": "people-easy-2",
+    "category": "People",
+    "difficulty": "easy",
+    "text": "Which Howard graduate became Vice President of the United States in 2021?",
+    "options": {
+      "A": "Michelle Obama",
+      "B": "Stacey Abrams",
+      "C": "Kamala Harris",
+      "D": "Condoleezza Rice"
+    },
+    "correct": "C",
+    "factTopic": "Kamala Harris"
+  },
+  {
+    "id": "people-easy-3",
+    "category": "People",
+    "difficulty": "easy",
+    "text": "Which Howard graduate played T'Challa in the 2018 film Black Panther?",
+    "options": {
+      "A": "Michael B. Jordan",
+      "B": "Denzel Washington",
+      "C": "Idris Elba",
+      "D": "Chadwick Boseman"
+    },
+    "correct": "D",
+    "factTopic": "Chadwick Boseman"
+  },
+  {
+    "id": "people-medium-1",
+    "category": "People",
+    "difficulty": "medium",
+    "text": "Which Howard graduate wrote the novel Beloved and won the Nobel Prize in Literature?",
+    "options": {
+      "A": "Maya Angelou",
+      "B": "Toni Morrison",
+      "C": "Alice Walker",
+      "D": "Gwendolyn Brooks"
+    },
+    "correct": "B",
+    "factTopic": "Toni Morrison"
+  },
+  {
+    "id": "people-medium-2",
+    "category": "People",
+    "difficulty": "medium",
+    "text": "Which Howard Law graduate became the first African American justice of the U.S. Supreme Court?",
+    "options": {
+      "A": "Thurgood Marshall",
+      "B": "Clarence Thomas",
+      "C": "Charles Hamilton Houston",
+      "D": "Earl Warren"
+    },
+    "correct": "A",
+    "factTopic": "Thurgood Marshall"
+  },
+  {
+    "id": "people-medium-3",
+    "category": "People",
+    "difficulty": "medium",
+    "text": "Who became Howard University's first Black president in 1926?",
+    "options": {
+      "A": "Booker T. Washington",
+      "B": "W. E. B. Du Bois",
+      "C": "Alain Locke",
+      "D": "Mordecai Wyatt Johnson"
+    },
+    "correct": "D",
+    "factTopic": "Mordecai Wyatt Johnson"
+  },
+  {
+    "id": "people-hard-1",
+    "category": "People",
+    "difficulty": "hard",
+    "text": "Which author of Their Eyes Were Watching God studied at Howard?",
+    "options": {
+      "A": "Langston Hughes",
+      "B": "Ralph Ellison",
+      "C": "Zora Neale Hurston",
+      "D": "James Baldwin"
+    },
+    "correct": "C",
+    "factTopic": "Zora Neale Hurston"
+  },
+  {
+    "id": "people-hard-2",
+    "category": "People",
+    "difficulty": "hard",
+    "text": "Which Howard graduate played Cookie Lyon in the TV series Empire?",
+    "options": {
+      "A": "Taraji P. Henson",
+      "B": "Viola Davis",
+      "C": "Octavia Spencer",
+      "D": "Regina King"
+    },
+    "correct": "A",
+    "factTopic": "Taraji P. Henson"
+  },
+  {
+    "id": "people-hard-3",
+    "category": "People",
+    "difficulty": "hard",
+    "text": "Which Howard graduate popularized the slogan \"Black Power\" in 1966?",
+    "options": {
+      "A": "Malcolm X",
+      "B": "Huey P. Newton",
+      "C": "John Lewis",
+      "D": "Stokely Carmichael"
+    },
+    "correct": "D",
+    "factTopic": "Stokely Carmichael"
+  },
+  {
+    "id": "places-easy-1",
+    "category": "Places",
+    "difficulty": "easy",
+    "text": "In which city is Howard University's main campus?",
+    "options": {
+      "A": "Baltimore",
+      "B": "Washington, D.C.",
+      "C": "Atlanta",
+      "D": "Philadelphia"
+    },
+    "correct": "B",
+    "factTopic": "Washington, D.C."
+  },
+  {
+    "id": "places-easy-2",
+    "category": "Places",
+    "difficulty": "easy",
+    "text": "What do students call Howard's main open quad at the center of campus?",
+    "options": {
+      "A": "The Quad",
+      "B": "The Green",
+      "C": "The Yard",
+      "D": "The Commons"
+    },
+    "correct": "C",
+    "factTopic": "Howard University"
+  },
+  {
+    "id": "places-easy-3",
+    "category": "Places",
+    "difficulty": "easy",
+    "text": "Which Howard library, topped by a clock tower, is one of the best-known buildings on campus?",
+    "options": {
+      "A": "Moorland Hall",
+      "B": "Douglass Hall",
+      "C": "Cramton Library",
+      "D": "Founders Library"
+    },
+    "correct": "D",
+    "factTopic": "Founders Library"
+  },
+  {
+    "id": "places-medium-1",
+    "category": "Places",
+    "difficulty": "medium",
+    "text": "Howard's Moorland-Spingarn Research Center is known for collecting what?",
+    "options": {
+      "A": "Rare plants and seeds",
+      "B": "Materials on the history and culture of people of African descent",
+      "C": "Medical equipment",
+      "D": "Sports trophies"
+    },
+    "correct": "B",
+    "factTopic": "Moorland–Spingarn Research Center"
+  },
+  {
+    "id": "places-medium-2",
+    "category": "Places",
+    "difficulty": "medium",
+    "text": "Howard Hall, a National Historic Landmark on campus, was the home of which person?",
+    "options": {
+      "A": "Oliver Otis Howard",
+      "B": "Frederick Douglass",
+      "C": "Mordecai Wyatt Johnson",
+      "D": "Thurgood Marshall"
+    },
+    "correct": "A",
+    "factTopic": "Oliver Otis Howard"
+  },
+  {
+    "id": "places-medium-3",
+    "category": "Places",
+    "difficulty": "medium",
+    "text": "Howard University Hospital grew out of which earlier hospital?",
+    "options": {
+      "A": "St. Elizabeths Hospital",
+      "B": "Walter Reed Hospital",
+      "C": "Freedmen's Hospital",
+      "D": "Johns Hopkins Hospital"
+    },
+    "correct": "C",
+    "factTopic": "Howard University Hospital"
+  },
+  {
+    "id": "places-hard-1",
+    "category": "Places",
+    "difficulty": "hard",
+    "text": "In which quadrant of Washington, D.C. is Howard's main campus?",
+    "options": {
+      "A": "Northeast",
+      "B": "Southeast",
+      "C": "Southwest",
+      "D": "Northwest"
+    },
+    "correct": "D",
+    "factTopic": "Washington, D.C."
+  },
+  {
+    "id": "places-hard-2",
+    "category": "Places",
+    "difficulty": "hard",
+    "text": "Which Howard building houses the Moorland-Spingarn Research Center?",
+    "options": {
+      "A": "Howard Hall",
+      "B": "Burr Gymnasium",
+      "C": "Founders Library",
+      "D": "Cramton Auditorium"
+    },
+    "correct": "C",
+    "factTopic": "Founders Library"
+  },
+  {
+    "id": "places-hard-3",
+    "category": "Places",
+    "difficulty": "hard",
+    "text": "Which avenue runs along the western edge of Howard's main campus?",
+    "options": {
+      "A": "Pennsylvania Avenue",
+      "B": "Georgia Avenue",
+      "C": "Massachusetts Avenue",
+      "D": "Wisconsin Avenue"
+    },
+    "correct": "B",
+    "factTopic": "Georgia Avenue"
+  },
+  {
+    "id": "misc-easy-1",
+    "category": "Miscellaneous",
+    "difficulty": "easy",
+    "text": "What is Howard University's mascot?",
+    "options": {
+      "A": "Eagle",
+      "B": "Tiger",
+      "C": "Bison",
+      "D": "Ram"
+    },
+    "correct": "C",
+    "factTopic": "Howard Bison and Lady Bison"
+  },
+  {
+    "id": "misc-easy-2",
+    "category": "Miscellaneous",
+    "difficulty": "easy",
+    "text": "What are Howard University's official colors?",
+    "options": {
+      "A": "Blue, white and red",
+      "B": "Gold and black",
+      "C": "Maroon and white",
+      "D": "Green and gold"
+    },
+    "correct": "A",
+    "factTopic": "Howard University"
+  },
+  {
+    "id": "misc-easy-3",
+    "category": "Miscellaneous",
+    "difficulty": "easy",
+    "text": "What is the name of Howard's student newspaper?",
+    "options": {
+      "A": "The Hilltop",
+      "B": "The Bison Times",
+      "C": "The Yard Report",
+      "D": "The Capital"
+    },
+    "correct": "A",
+    "factTopic": "The Hilltop"
+  },
+  {
+    "id": "misc-medium-1",
+    "category": "Miscellaneous",
+    "difficulty": "medium",
+    "text": "What is the name of Howard's marching band?",
+    "options": {
+      "A": "The Sonic Boom of the South",
+      "B": "The Showtime Marching Band",
+      "C": "The Marching 100",
+      "D": "The Human Jukebox"
+    },
+    "correct": "B",
+    "factTopic": "Howard University"
+  },
+  {
+    "id": "misc-medium-2",
+    "category": "Miscellaneous",
+    "difficulty": "medium",
+    "text": "How many of the nine historically Black Greek-letter organizations (the Divine Nine) were founded at Howard?",
+    "options": {
+      "A": "Two",
+      "B": "Three",
+      "C": "Four",
+      "D": "Five"
+    },
+    "correct": "D",
+    "factTopic": "National Pan-Hellenic Council"
+  },
+  {
+    "id": "misc-medium-3",
+    "category": "Miscellaneous",
+    "difficulty": "medium",
+    "text": "Which nickname do many students and alumni use for Howard University?",
+    "options": {
+      "A": "The Mecca",
+      "B": "The Capstone",
+      "C": "The Plains",
+      "D": "The Citadel"
+    },
+    "correct": "A",
+    "factTopic": "Howard University"
+  },
+  {
+    "id": "misc-hard-1",
+    "category": "Miscellaneous",
+    "difficulty": "hard",
+    "text": "Founded at Howard in 1908, which was the first Greek-letter sorority established by African American college women?",
+    "options": {
+      "A": "Delta Sigma Theta",
+      "B": "Zeta Phi Beta",
+      "C": "Sigma Gamma Rho",
+      "D": "Alpha Kappa Alpha"
+    },
+    "correct": "D",
+    "factTopic": "Alpha Kappa Alpha"
+  },
+  {
+    "id": "misc-hard-2",
+    "category": "Miscellaneous",
+    "difficulty": "hard",
+    "text": "Which Howard Law School leader and mentor of Thurgood Marshall is known as \"the man who killed Jim Crow\"?",
+    "options": {
+      "A": "Charles Hamilton Houston",
+      "B": "W. E. B. Du Bois",
+      "C": "A. Philip Randolph",
+      "D": "Ralph Bunche"
+    },
+    "correct": "A",
+    "factTopic": "Charles Hamilton Houston"
+  },
+  {
+    "id": "misc-hard-3",
+    "category": "Miscellaneous",
+    "difficulty": "hard",
+    "text": "Howard's motto, \"Veritas et Utilitas\", means what in English?",
+    "options": {
+      "A": "Faith and Knowledge",
+      "B": "Light and Liberty",
+      "C": "Truth and Service",
+      "D": "Unity and Strength"
+    },
+    "correct": "C",
+    "factTopic": "Howard University"
+  }
+]
