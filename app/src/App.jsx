@@ -1,10 +1,20 @@
-import { strings } from './strings';
+import { HashRouter } from 'react-router-dom';
+import CssBaseline from '@mui/material/CssBaseline';
+import { ThemeProvider } from '@mui/material/styles';
+import { ErrorBoundary } from './components/ErrorBoundary';
+import { AppRoutes } from './routes';
+import { theme } from './theme';
 
+/** Hash routing so deep links work on GitHub Pages without server rewrites. */
 export function App() {
   return (
-    <main data-testid="home">
-      <h1>{strings.appName}</h1>
-      <p>{strings.tagline}</p>
-    </main>
+    <ThemeProvider theme={theme}>
+      <CssBaseline />
+      <ErrorBoundary>
+        <HashRouter>
+          <AppRoutes />
+        </HashRouter>
+      </ErrorBoundary>
+    </ThemeProvider>
   );
 }
