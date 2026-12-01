@@ -1,0 +1,17 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    { "label": "Install", "type": "shell", "command": "npm ci", "options": { "cwd": "${workspaceFolder}/app" } },
+    { "label": "Run app (dev server)", "type": "shell", "command": "npm run dev", "options": { "cwd": "${workspaceFolder}/app" }, "isBackground": true, "problemMatcher": [] },
+    { "label": "Unit + component tests", "type": "shell", "command": "npm test", "options": { "cwd": "${workspaceFolder}/app" }, "group": { "kind": "test", "isDefault": true } },
+    { "label": "Coverage", "type": "shell", "command": "npm run coverage", "options": { "cwd": "${workspaceFolder}/app" } },
+    { "label": "Build", "type": "shell", "command": "npm run build", "options": { "cwd": "${workspaceFolder}/app" }, "group": "build" },
+    { "label": "Preview build", "type": "shell", "command": "npm run preview", "options": { "cwd": "${workspaceFolder}/app" }, "isBackground": true, "problemMatcher": [] },
+    {
+      "label": "Selenium tests (needs Preview build running)",
+      "type": "shell",
+      "command": "python3 -m unittest discover -s selenium_tests -v",
+      "options": { "cwd": "${workspaceFolder}", "env": { "BASE_URL": "http://localhost:4173/" } }
+    }
+  ]
+}
