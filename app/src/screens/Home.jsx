@@ -1,4 +1,5 @@
-import { Link as RouterLink } from 'react-router-dom';
+import { Link as RouterLink, useLocation } from 'react-router-dom';
+import Alert from '@mui/material/Alert';
 import Box from '@mui/material/Box';
 import Button from '@mui/material/Button';
 import Typography from '@mui/material/Typography';
@@ -12,8 +13,14 @@ const ACTIONS = [
 ];
 
 export default function Home() {
+  const { state } = useLocation();
   return (
     <Box data-testid="home">
+      {state?.notice === 'reset' && (
+        <Alert severity="info" data-testid="reset-notice" sx={{ mb: 3 }}>
+          {strings.resetNotice}
+        </Alert>
+      )}
       <Typography variant="h1" component="h1" gutterBottom>
         {strings.appName}
       </Typography>

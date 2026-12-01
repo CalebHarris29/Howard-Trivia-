@@ -2,6 +2,7 @@ import { HashRouter } from 'react-router-dom';
 import CssBaseline from '@mui/material/CssBaseline';
 import { ThemeProvider } from '@mui/material/styles';
 import { ErrorBoundary } from './components/ErrorBoundary';
+import { GameProvider } from './game/GameContext';
 import { AppRoutes } from './routes';
 import { theme } from './theme';
 
@@ -11,9 +12,11 @@ export function App() {
     <ThemeProvider theme={theme}>
       <CssBaseline />
       <ErrorBoundary>
-        <HashRouter>
-          <AppRoutes />
-        </HashRouter>
+        <GameProvider>
+          <HashRouter>
+            <AppRoutes />
+          </HashRouter>
+        </GameProvider>
       </ErrorBoundary>
     </ThemeProvider>
   );
