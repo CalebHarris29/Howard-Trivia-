@@ -68,6 +68,15 @@ export const strings = {
     start: 'Start',
   },
 
+  teamSetup: {
+    title: 'Team Trivia',
+    intro: 'Pass-and-play on one screen: 2 to 4 teams take turns. If a team misses, the next team can steal.',
+    online: 'Online play with game codes is coming later. For now, all teams share this screen.',
+    count: 'Number of teams',
+    teamLabel: (n) => `Team ${n} name`,
+    start: 'Start',
+  },
+
   play: {
     title: 'Game board',
     boardCaption: (cats, rows) => `Game board: ${cats} categories, ${rows} rows. Choose a tile to answer its question.`,
@@ -140,6 +149,26 @@ export const strings = {
   },
 
   custom: {
+    title: 'Create Your Own',
+    intro: 'Choose categories, difficulty and board size on this one screen. Changing one setting keeps the others.',
+    categories: 'Categories (choose 2 to 4)',
+    difficulty: 'Difficulty',
+    difficulties: {
+      mixed: 'Mixed: row 1 easy, row 2 medium, row 3 hard',
+      easy: 'Easy only (100 points each)',
+      medium: 'Medium only (200 points each)',
+      hard: 'Hard only (300 points each)',
+    },
+    rows: 'Board size: rows',
+    rowsOption: (n) => `${n} ${n === 1 ? 'row' : 'rows'}`,
+    gameName: 'Game name',
+    gameNameHint: 'Optional, up to 50 characters.',
+    review: 'Review and start',
+    confirmTitle: 'Start this game?',
+    confirmStart: 'Start game',
+    confirmBack: 'Change settings',
+    summary: (cats, rows, diff) => `${cats.join(', ')}; ${rows} ${rows === 1 ? 'row' : 'rows'}; difficulty: ${diff}.`,
+    fixErrors: 'Fix the highlighted settings, then press Review and start.',
     preview: (cats, rows) =>
       `${cats} ${cats === 1 ? 'category' : 'categories'} x ${rows} ${rows === 1 ? 'row' : 'rows'} = ${cats * rows} ${
         cats * rows === 1 ? 'tile' : 'tiles'
