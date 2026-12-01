@@ -78,6 +78,45 @@ class HomeTests(E2ETestCase):
         self.assertIn("Howard Trivia", home.text)
         self.assertEqual(self.driver.title, "Howard Trivia")
 
+    def test_home_has_four_big_actions(self):
+        self.open()
+        for testid in ("home-solo", "home-team", "home-create", "home-help"):
+            self.assertTrue(self.by_testid(testid).is_displayed())
+
+
+class ShellTests(E2ETestCase):
+    ROUTES = ["", "setup/solo", "setup/team", "create", "how-to-play", "login", "no-such-page"]
+
+    def test_nav_and_breadcrumb_on_every_page(self):
+        for route in self.ROUTES:
+            with self.subTest(route=route):
+                self.open(route)
+                for testid in ("nav-solo", "nav-team", "nav-create", "nav-help", "nav-login", "breadcrumb"):
+                    self.by_testid(testid)
+
+    def test_nav_login_opens_login_page(self):
+        self.open()
+        self.by_testid("nav-login").click()
+        self.assertIn("coming soon", self.by_testid("login").text.lower())
+
+    def test_unknown_route_shows_not_found_with_return_home(self):
+        self.open("no-such-page")
+        self.by_testid("not-found")
+        self.by_testid("return-home").click()
+        self.by_testid("home")
+
+    def test_no_horizontal_scroll_at_1024_and_360(self):
+        for width in (1024, 360):
+            with self.subTest(width=width):
+                self.driver.set_window_size(width, 900)
+                self.open()
+                self.by_testid("home")
+                overflow = self.driver.execute_script(
+                    "return document.documentElement.scrollWidth - document.documentElement.clientWidth"
+                )
+                self.assertLessEqual(overflow, 0)
+        self.driver.set_window_size(1280, 900)
+
 
 if __name__ == "__main__":
     unittest.main()

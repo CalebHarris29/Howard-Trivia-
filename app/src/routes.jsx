@@ -1,0 +1,29 @@
+// Route table, exported separately from the router so tests can wrap it in a MemoryRouter.
+import { useRoutes } from 'react-router-dom';
+import { Layout } from './components/Layout';
+import Home from './screens/Home';
+import Login from './screens/Login';
+import NotFound from './screens/NotFound';
+import Placeholder from './screens/Placeholder';
+import { strings } from './strings';
+
+export const routes = [
+  {
+    element: <Layout />,
+    children: [
+      { path: '/', element: <Home /> },
+      { path: '/setup/solo', element: <Placeholder title={strings.crumbs.soloSetup} /> },
+      { path: '/setup/team', element: <Placeholder title={strings.crumbs.teamSetup} /> },
+      { path: '/create', element: <Placeholder title={strings.crumbs.create} /> },
+      { path: '/play', element: <Placeholder title={strings.crumbs.play} /> },
+      { path: '/results', element: <Placeholder title={strings.crumbs.results} /> },
+      { path: '/how-to-play', element: <Placeholder title={strings.crumbs.help} /> },
+      { path: '/login', element: <Login /> },
+      { path: '*', element: <NotFound /> },
+    ],
+  },
+];
+
+export function AppRoutes() {
+  return useRoutes(routes);
+}
