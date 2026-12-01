@@ -40,6 +40,65 @@ export const strings = {
     help: 'How to Play',
     helpHint: 'Rules, scoring and stealing explained.',
   },
+  help: {
+    title: 'How to Play',
+    sections: [
+      {
+        heading: 'The goal',
+        body: [
+          'Answer trivia questions about Howard University to earn points. Pick a tile on the board: the column is the category and the number is the points.',
+        ],
+      },
+      {
+        heading: 'Ways to play',
+        body: [
+          'Solo Trivia: enter a username and play on your own.',
+          'Team Trivia: 2 to 4 teams take turns on the same screen (pass-and-play).',
+          'Create Your Own: choose 2 to 4 categories, the difficulty and the number of rows, and give your game a name if you like.',
+          'Online play with game codes is coming later.',
+        ],
+      },
+      {
+        heading: 'Scoring',
+        body: [
+          'Row 1 is easy (100 points), row 2 is medium (200) and row 3 is hard (300).',
+          'A correct answer earns the tile\'s points. A wrong answer earns 0; you never lose points.',
+          'Once a question has been played, its tile is marked Done and cannot be chosen again.',
+          'The game ends when every tile is done, or when you choose Exit Game and confirm.',
+        ],
+      },
+      {
+        heading: 'Teams and stealing',
+        body: [
+          'The team shown as Picking chooses a tile and answers first.',
+          'If that team is wrong, the correct answer stays hidden and the next team in order can steal for the full points. Each team gets one try per question.',
+          'The question closes when a team is right or every team has tried. The next team in order picks the next tile.',
+          'The team with the most points wins. If the top scores are equal, the game is a tie.',
+        ],
+      },
+      {
+        heading: 'Learn more',
+        body: [
+          'After each question, a short extra fact from Wikipedia appears. If it cannot load within 3 seconds, you will see a message and can keep playing.',
+        ],
+      },
+      {
+        heading: 'Keyboard',
+        body: [
+          'Everything works with a keyboard: Tab moves between controls, Enter or Space activates them, and the arrow keys move between answer options.',
+        ],
+      },
+      {
+        heading: 'What is saved',
+        body: [
+          'Only the names you type and your scores, and only in this browser tab while you play. Nothing is sent to a server and there is no tracking.',
+          'Refreshing or closing the page clears the game. Accounts and saved results are coming later.',
+        ],
+      },
+    ],
+    start: 'Start a solo game',
+  },
+
   login: {
     title: 'Log in',
     comingSoon: 'Accounts are coming soon.',
@@ -133,7 +192,6 @@ export const strings = {
     noGame: 'There is no finished game to show yet.',
   },
 
-  comingNext: 'This screen is being built.',
 
   errors: {
     nameRequired: 'Enter a name (1 to 20 characters) to continue.',

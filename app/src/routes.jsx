@@ -9,8 +9,7 @@ import Results from './screens/Results';
 import SoloSetup from './screens/SoloSetup';
 import CreateYourOwn from './screens/CreateYourOwn';
 import TeamSetup from './screens/TeamSetup';
-import Placeholder from './screens/Placeholder';
-import { strings } from './strings';
+import HowToPlay from './screens/HowToPlay';
 
 export const routes = [
   {
@@ -22,7 +21,7 @@ export const routes = [
       { path: '/create', element: <CreateYourOwn /> },
       { path: '/play', element: <Play /> },
       { path: '/results', element: <Results /> },
-      { path: '/how-to-play', element: <Placeholder title={strings.crumbs.help} /> },
+      { path: '/how-to-play', element: <HowToPlay /> },
       { path: '/login', element: <Login /> },
       { path: '*', element: <NotFound /> },
     ],

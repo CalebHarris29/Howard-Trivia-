@@ -341,6 +341,16 @@ class TeamJourneyTests(E2ETestCase):
         self.assertEqual(self.by_testid("final-score-Blue").text, "0")
 
 
+class HowToPlayTests(E2ETestCase):
+    def test_how_to_play_explains_scoring_stealing_and_storage(self):
+        self.open()
+        self.by_testid("nav-help").click()
+        text = self.by_testid("how-to-play").text
+        self.assertIn("steal for the full points", text)
+        self.assertIn("A wrong answer earns 0", text)
+        self.assertIn("Nothing is sent to a server", text)
+
+
 class KeyboardTests(E2ETestCase):
     """NF04: a full question can be played with the keyboard only."""
 
