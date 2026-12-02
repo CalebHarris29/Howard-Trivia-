@@ -37,6 +37,11 @@ cd .. && BASE_URL=http://localhost:4173/ python3 -m unittest discover -s seleniu
 Selenium tests are skipped unless `BASE_URL` is set. CI runs them against `vite preview`; if your local
 Chrome and chromedriver versions disagree, rely on the CI result.
 
+## Testing Doc
+
+The course Testing Doc (validation, verification, results and the Human Contribution Certificate) and the raw
+test evidence are in [`docs/testing/`](docs/testing/README.md).
+
 ## GitHub workflow
 
 - `main` is the default branch. Work on `feature/<name>` branches and open a pull request listing the
