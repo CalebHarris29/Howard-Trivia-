@@ -1,0 +1,31 @@
+# Selenium (Python unittest) against the live GitHub Pages site
+# Command: BASE_URL=https://oseipokuamoafo.github.io/jeopardy/ python -m unittest discover -s selenium_tests -v
+# Run at: 2026-12-02 22:40:58 UTC
+test_board_matches_selected_categories_size_and_difficulty (test_e2e_selenium.CreateYourOwnTests.test_board_matches_selected_categories_size_and_difficulty) ... ok
+test_too_few_categories_is_rejected (test_e2e_selenium.CreateYourOwnTests.test_too_few_categories_is_rejected) ... ok
+test_home_has_four_big_actions (test_e2e_selenium.HomeTests.test_home_has_four_big_actions) ... ok
+test_home_page_loads (test_e2e_selenium.HomeTests.test_home_page_loads) ... ok
+test_how_to_play_explains_scoring_stealing_and_storage (test_e2e_selenium.HowToPlayTests.test_how_to_play_explains_scoring_stealing_and_storage) ... ok
+test_keyboard_only_answer (test_e2e_selenium.KeyboardTests.test_keyboard_only_answer) ... ok
+test_complete_game_shows_results_then_play_again_and_return_home (test_e2e_selenium.ResultsJourneyTests.test_complete_game_shows_results_then_play_again_and_return_home) ... ok
+test_nav_and_breadcrumb_on_every_page (test_e2e_selenium.ShellTests.test_nav_and_breadcrumb_on_every_page) ... ok
+test_nav_login_opens_login_page (test_e2e_selenium.ShellTests.test_nav_login_opens_login_page) ... ok
+test_no_horizontal_scroll_at_1024_and_360 (test_e2e_selenium.ShellTests.test_no_horizontal_scroll_at_1024_and_360) ... ok
+test_unknown_route_shows_not_found_with_return_home (test_e2e_selenium.ShellTests.test_unknown_route_shows_not_found_with_return_home) ... ok
+test_back_and_cancel_leave_setup (test_e2e_selenium.SoloJourneyTests.test_back_and_cancel_leave_setup) ... ok
+test_correct_answer_awards_points (test_e2e_selenium.SoloJourneyTests.test_correct_answer_awards_points) ... ok
+test_exit_game_asks_to_confirm (test_e2e_selenium.SoloJourneyTests.test_exit_game_asks_to_confirm) ... ok
+test_missing_username_shows_error_and_stays_on_setup (test_e2e_selenium.SoloJourneyTests.test_missing_username_shows_error_and_stays_on_setup) ... ok
+test_refresh_resets_the_game (test_e2e_selenium.SoloJourneyTests.test_refresh_resets_the_game) ... ok
+test_script_like_username_is_rejected (test_e2e_selenium.SoloJourneyTests.test_script_like_username_is_rejected) ... ok
+test_solo_start_shows_board_with_12_tiles_and_score_0 (test_e2e_selenium.SoloJourneyTests.test_solo_start_shows_board_with_12_tiles_and_score_0) ... ok
+test_submit_disabled_until_option_chosen (test_e2e_selenium.SoloJourneyTests.test_submit_disabled_until_option_chosen) ... ok
+test_wrong_answer_gives_0_and_closes_tile (test_e2e_selenium.SoloJourneyTests.test_wrong_answer_gives_0_and_closes_tile) ... ok
+test_duplicate_team_names_are_rejected (test_e2e_selenium.TeamJourneyTests.test_duplicate_team_names_are_rejected) ... ok
+test_steal_banner_after_wrong_first_answer (test_e2e_selenium.TeamJourneyTests.test_steal_banner_after_wrong_first_answer) ... ok
+test_team_game_to_results_with_winner (test_e2e_selenium.TeamJourneyTests.test_team_game_to_results_with_winner) ... ok
+
+----------------------------------------------------------------------
+Ran 23 tests in 34.826s
+
+OK

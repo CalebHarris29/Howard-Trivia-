@@ -1,0 +1,666 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<testsuites name="vitest tests" tests="203" failures="0" errors="0" time="8.336">
+    <testsuite name="tests/App.test.jsx" timestamp="2026-12-02T22:43:07.817Z" hostname="Geralds-MacBook-Pro-2.local" tests="17" failures="0" errors="0" skipped="0" time="1.275550333">
+        <testcase classname="tests/App.test.jsx" name="app shell &gt; renders Home inside the hash router" time="0.192997417">
+            <system-err>
+⚠️ React Router Future Flag Warning: React Router will begin wrapping state updates in `React.startTransition` in v7. You can use the `v7_startTransition` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/future#v7_starttransition.
+⚠️ React Router Future Flag Warning: Relative route resolution within Splat routes is changing in v7. You can use the `v7_relativeSplatPath` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/future#v7_relativesplatpath.
+
+            </system-err>
+        </testcase>
+        <testcase classname="tests/App.test.jsx" name="app shell &gt; / has the top nav, a breadcrumb and the privacy footer" time="0.028972333">
+        </testcase>
+        <testcase classname="tests/App.test.jsx" name="app shell &gt; /setup/solo has the top nav, a breadcrumb and the privacy footer" time="0.226107708">
+        </testcase>
+        <testcase classname="tests/App.test.jsx" name="app shell &gt; /setup/team has the top nav, a breadcrumb and the privacy footer" time="0.125206083">
+        </testcase>
+        <testcase classname="tests/App.test.jsx" name="app shell &gt; /create has the top nav, a breadcrumb and the privacy footer" time="0.107937708">
+        </testcase>
+        <testcase classname="tests/App.test.jsx" name="app shell &gt; /play has the top nav, a breadcrumb and the privacy footer" time="0.022875834">
+        </testcase>
+        <testcase classname="tests/App.test.jsx" name="app shell &gt; /results has the top nav, a breadcrumb and the privacy footer" time="0.02546475">
+        </testcase>
+        <testcase classname="tests/App.test.jsx" name="app shell &gt; /how-to-play has the top nav, a breadcrumb and the privacy footer" time="0.052320083">
+        </testcase>
+        <testcase classname="tests/App.test.jsx" name="app shell &gt; /login has the top nav, a breadcrumb and the privacy footer" time="0.041057834">
+        </testcase>
+        <testcase classname="tests/App.test.jsx" name="app shell &gt; /nope has the top nav, a breadcrumb and the privacy footer" time="0.061278834">
+        </testcase>
+        <testcase classname="tests/App.test.jsx" name="app shell &gt; marks the current page in the nav and breadcrumb" time="0.02573675">
+        </testcase>
+        <testcase classname="tests/App.test.jsx" name="app shell &gt; Home offers Solo, Team, Create Your Own and How to Play" time="0.034030708">
+        </testcase>
+        <testcase classname="tests/App.test.jsx" name="app shell &gt; nav links navigate" time="0.12556025">
+        </testcase>
+        <testcase classname="tests/App.test.jsx" name="app shell &gt; unknown pages show Not found with a way home" time="0.061411167">
+        </testcase>
+        <testcase classname="tests/App.test.jsx" name="app shell &gt; Log in explains accounts are coming and what they would store" time="0.028166041">
+        </testcase>
+        <testcase classname="tests/App.test.jsx" name="app shell &gt; has a skip link to the main content" time="0.024459375">
+        </testcase>
+        <testcase classname="tests/App.test.jsx" name="ErrorBoundary &gt; shows a friendly message and a Return Home button" time="0.090739916">
+        </testcase>
+    </testsuite>
+    <testsuite name="tests/a11y.test.jsx" timestamp="2026-12-02T22:43:07.819Z" hostname="Geralds-MacBook-Pro-2.local" tests="10" failures="0" errors="0" skipped="0" time="4.509591375">
+        <testcase classname="tests/a11y.test.jsx" name="accessibility (axe) &gt; /" time="0.420172291">
+            <system-err>
+⚠️ React Router Future Flag Warning: React Router will begin wrapping state updates in `React.startTransition` in v7. You can use the `v7_startTransition` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/future#v7_starttransition.
+⚠️ React Router Future Flag Warning: Relative route resolution within Splat routes is changing in v7. You can use the `v7_relativeSplatPath` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/future#v7_relativesplatpath.
+
+            </system-err>
+        </testcase>
+        <testcase classname="tests/a11y.test.jsx" name="accessibility (axe) &gt; /setup/solo" time="0.356265291">
+        </testcase>
+        <testcase classname="tests/a11y.test.jsx" name="accessibility (axe) &gt; /setup/team" time="0.424251834">
+        </testcase>
+        <testcase classname="tests/a11y.test.jsx" name="accessibility (axe) &gt; /create" time="0.411309792">
+        </testcase>
+        <testcase classname="tests/a11y.test.jsx" name="accessibility (axe) &gt; /how-to-play" time="0.176018875">
+        </testcase>
+        <testcase classname="tests/a11y.test.jsx" name="accessibility (axe) &gt; /login" time="0.137738208">
+        </testcase>
+        <testcase classname="tests/a11y.test.jsx" name="accessibility (axe) &gt; /missing" time="0.126998917">
+        </testcase>
+        <testcase classname="tests/a11y.test.jsx" name="accessibility (axe) &gt; solo setup with a validation error" time="0.207963042">
+        </testcase>
+        <testcase classname="tests/a11y.test.jsx" name="accessibility (axe) &gt; board, open question, feedback and results" time="1.434816375">
+            <system-err>
+Error: Not implemented: HTMLCanvasElement.prototype.getContext (without installing the canvas npm package)
+    at module.exports (/Users/geraldamoafo/Downloads/jeopardy/app/node_modules/jsdom/lib/jsdom/browser/not-implemented.js:9:17)
+    at HTMLCanvasElementImpl.getContext (/Users/geraldamoafo/Downloads/jeopardy/app/node_modules/jsdom/lib/jsdom/living/nodes/HTMLCanvasElement-impl.js:42:5)
+    at HTMLCanvasElement.getContext (/Users/geraldamoafo/Downloads/jeopardy/app/node_modules/jsdom/lib/jsdom/living/generated/HTMLCanvasElement.js:131:58)
+    at /Users/geraldamoafo/Downloads/jeopardy/app/node_modules/axe-core/axe.js:21334:49
+    at Object.get (/Users/geraldamoafo/Downloads/jeopardy/app/node_modules/axe-core/axe.js:15329:23)
+    at _isIconLigature (/Users/geraldamoafo/Downloads/jeopardy/app/node_modules/axe-core/axe.js:21333:41)
+    at /Users/geraldamoafo/Downloads/jeopardy/app/node_modules/axe-core/axe.js:21423:37
+    at Array.map (&lt;anonymous&gt;)
+    at visibleVirtual (/Users/geraldamoafo/Downloads/jeopardy/app/node_modules/axe-core/axe.js:21417:35)
+    at Object.labelContentNameMismatchEvaluate (/Users/geraldamoafo/Downloads/jeopardy/app/node_modules/axe-core/axe.js:31004:25) undefined
+
+Warning: An update to Transition inside a test was not wrapped in act(...).
+
+When testing, code that causes React state updates should be wrapped into act(...):
+
+act(() =&gt; {
+  /* fire events that update state */
+});
+/* assert on the output */
+
+This ensures that you&apos;re testing the behavior the user would see in the browser. Learn more at https://reactjs.org/link/wrap-tests-with-act
+    at Transition (/Users/geraldamoafo/Downloads/jeopardy/app/node_modules/react-transition-group/cjs/Transition.js:135:30)
+    at Fade (/Users/geraldamoafo/Downloads/jeopardy/app/node_modules/@mui/material/node/Fade/Fade.js:33:42)
+    at Backdrop (/Users/geraldamoafo/Downloads/jeopardy/app/node_modules/@mui/material/node/Backdrop/Backdrop.js:60:59)
+    at /Users/geraldamoafo/Downloads/jeopardy/app/node_modules/@emotion/react/dist/emotion-element-e8f4cc37.development.cjs.js:60:23
+    at div
+    at /Users/geraldamoafo/Downloads/jeopardy/app/node_modules/@emotion/react/dist/emotion-element-e8f4cc37.development.cjs.js:60:23
+    at Portal (/Users/geraldamoafo/Downloads/jeopardy/app/node_modules/@mui/material/node/Portal/Portal.js:32:5)
+    at Modal (/Users/geraldamoafo/Downloads/jeopardy/app/node_modules/@mui/material/node/Modal/Modal.js:89:59)
+    at /Users/geraldamoafo/Downloads/jeopardy/app/node_modules/@emotion/react/dist/emotion-element-e8f4cc37.development.cjs.js:60:23
+    at Dialog (/Users/geraldamoafo/Downloads/jeopardy/app/node_modules/@mui/material/node/Dialog/Dialog.js:201:59)
+    at QuestionDialog (/Users/geraldamoafo/Downloads/jeopardy/app/src/components/QuestionDialog.jsx:46:27)
+    at div
+    at /Users/geraldamoafo/Downloads/jeopardy/app/node_modules/@emotion/react/dist/emotion-element-e8f4cc37.development.cjs.js:60:23
+    at Box (/Users/geraldamoafo/Downloads/jeopardy/app/node_modules/@mui/system/createBox/createBox.js:27:41)
+    at Play (/Users/geraldamoafo/Downloads/jeopardy/app/src/screens/Play.jsx:223:39)
+    at RenderedRoute (/Users/geraldamoafo/Downloads/jeopardy/app/node_modules/react-router/dist/umd/react-router.development.js:535:7)
+    at Outlet (/Users/geraldamoafo/Downloads/jeopardy/app/node_modules/react-router/dist/umd/react-router.development.js:1182:28)
+    at main
+    at /Users/geraldamoafo/Downloads/jeopardy/app/node_modules/@emotion/react/dist/emotion-element-e8f4cc37.development.cjs.js:60:23
+    at Container (/Users/geraldamoafo/Downloads/jeopardy/app/node_modules/@mui/system/Container/createContainer.js:110:19)
+    at div
+    at /Users/geraldamoafo/Downloads/jeopardy/app/node_modules/@emotion/react/dist/emotion-element-e8f4cc37.development.cjs.js:60:23
+    at Box (/Users/geraldamoafo/Downloads/jeopardy/app/node_modules/@mui/system/createBox/createBox.js:27:41)
+    at Layout (/Users/geraldamoafo/Downloads/jeopardy/app/src/components/Layout.jsx:147:49)
+    at RenderedRoute (/Users/geraldamoafo/Downloads/jeopardy/app/node_modules/react-router/dist/umd/react-router.development.js:535:7)
+    at AppRoutes (/Users/geraldamoafo/Downloads/jeopardy/app/src/routes.jsx:83:32)
+    at Router (/Users/geraldamoafo/Downloads/jeopardy/app/node_modules/react-router/dist/umd/react-router.development.js:1203:17)
+    at MemoryRouter (/Users/geraldamoafo/Downloads/jeopardy/app/node_modules/react-router/dist/umd/react-router.development.js:1097:7)
+    at GameProvider (/Users/geraldamoafo/Downloads/jeopardy/app/src/game/GameContext.jsx:12:25)
+    at DefaultPropsProvider (/Users/geraldamoafo/Downloads/jeopardy/app/node_modules/@mui/system/DefaultPropsProvider/DefaultPropsProvider.js:17:3)
+    at RtlProvider (/Users/geraldamoafo/Downloads/jeopardy/app/node_modules/@mui/system/RtlProvider/index.js:15:3)
+    at ThemeProvider (/Users/geraldamoafo/Downloads/jeopardy/app/node_modules/@mui/private-theming/node/ThemeProvider/ThemeProvider.js:40:5)
+    at ThemeProvider (/Users/geraldamoafo/Downloads/jeopardy/app/node_modules/@mui/system/ThemeProvider/ThemeProvider.js:56:5)
+    at ThemeProviderNoVars (/Users/geraldamoafo/Downloads/jeopardy/app/node_modules/@mui/material/node/styles/ThemeProviderNoVars.js:15:10)
+    at ThemeProvider (/Users/geraldamoafo/Downloads/jeopardy/app/node_modules/@mui/material/node/styles/ThemeProvider.js:16:3)
+Warning: An update to Transition inside a test was not wrapped in act(...).
+
+When testing, code that causes React state updates should be wrapped into act(...):
+
+act(() =&gt; {
+  /* fire events that update state */
+});
+/* assert on the output */
+
+This ensures that you&apos;re testing the behavior the user would see in the browser. Learn more at https://reactjs.org/link/wrap-tests-with-act
+    at Transition (/Users/geraldamoafo/Downloads/jeopardy/app/node_modules/react-transition-group/cjs/Transition.js:135:30)
+    at Fade (/Users/geraldamoafo/Downloads/jeopardy/app/node_modules/@mui/material/node/Fade/Fade.js:33:42)
+    at FocusTrap (/Users/geraldamoafo/Downloads/jeopardy/app/node_modules/@mui/material/node/Unstable_TrapFocus/FocusTrap.js:85:5)
+    at div
+    at /Users/geraldamoafo/Downloads/jeopardy/app/node_modules/@emotion/react/dist/emotion-element-e8f4cc37.development.cjs.js:60:23
+    at Portal (/Users/geraldamoafo/Downloads/jeopardy/app/node_modules/@mui/material/node/Portal/Portal.js:32:5)
+    at Modal (/Users/geraldamoafo/Downloads/jeopardy/app/node_modules/@mui/material/node/Modal/Modal.js:89:59)
+    at /Users/geraldamoafo/Downloads/jeopardy/app/node_modules/@emotion/react/dist/emotion-element-e8f4cc37.development.cjs.js:60:23
+    at Dialog (/Users/geraldamoafo/Downloads/jeopardy/app/node_modules/@mui/material/node/Dialog/Dialog.js:201:59)
+    at QuestionDialog (/Users/geraldamoafo/Downloads/jeopardy/app/src/components/QuestionDialog.jsx:46:27)
+    at div
+    at /Users/geraldamoafo/Downloads/jeopardy/app/node_modules/@emotion/react/dist/emotion-element-e8f4cc37.development.cjs.js:60:23
+    at Box (/Users/geraldamoafo/Downloads/jeopardy/app/node_modules/@mui/system/createBox/createBox.js:27:41)
+    at Play (/Users/geraldamoafo/Downloads/jeopardy/app/src/screens/Play.jsx:223:39)
+    at RenderedRoute (/Users/geraldamoafo/Downloads/jeopardy/app/node_modules/react-router/dist/umd/react-router.development.js:535:7)
+    at Outlet (/Users/geraldamoafo/Downloads/jeopardy/app/node_modules/react-router/dist/umd/react-router.development.js:1182:28)
+    at main
+    at /Users/geraldamoafo/Downloads/jeopardy/app/node_modules/@emotion/react/dist/emotion-element-e8f4cc37.development.cjs.js:60:23
+    at Container (/Users/geraldamoafo/Downloads/jeopardy/app/node_modules/@mui/system/Container/createContainer.js:110:19)
+    at div
+    at /Users/geraldamoafo/Downloads/jeopardy/app/node_modules/@emotion/react/dist/emotion-element-e8f4cc37.development.cjs.js:60:23
+    at Box (/Users/geraldamoafo/Downloads/jeopardy/app/node_modules/@mui/system/createBox/createBox.js:27:41)
+    at Layout (/Users/geraldamoafo/Downloads/jeopardy/app/src/components/Layout.jsx:147:49)
+    at RenderedRoute (/Users/geraldamoafo/Downloads/jeopardy/app/node_modules/react-router/dist/umd/react-router.development.js:535:7)
+    at AppRoutes (/Users/geraldamoafo/Downloads/jeopardy/app/src/routes.jsx:83:32)
+    at Router (/Users/geraldamoafo/Downloads/jeopardy/app/node_modules/react-router/dist/umd/react-router.development.js:1203:17)
+    at MemoryRouter (/Users/geraldamoafo/Downloads/jeopardy/app/node_modules/react-router/dist/umd/react-router.development.js:1097:7)
+    at GameProvider (/Users/geraldamoafo/Downloads/jeopardy/app/src/game/GameContext.jsx:12:25)
+    at DefaultPropsProvider (/Users/geraldamoafo/Downloads/jeopardy/app/node_modules/@mui/system/DefaultPropsProvider/DefaultPropsProvider.js:17:3)
+    at RtlProvider (/Users/geraldamoafo/Downloads/jeopardy/app/node_modules/@mui/system/RtlProvider/index.js:15:3)
+    at ThemeProvider (/Users/geraldamoafo/Downloads/jeopardy/app/node_modules/@mui/private-theming/node/ThemeProvider/ThemeProvider.js:40:5)
+    at ThemeProvider (/Users/geraldamoafo/Downloads/jeopardy/app/node_modules/@mui/system/ThemeProvider/ThemeProvider.js:56:5)
+    at ThemeProviderNoVars (/Users/geraldamoafo/Downloads/jeopardy/app/node_modules/@mui/material/node/styles/ThemeProviderNoVars.js:15:10)
+    at ThemeProvider (/Users/geraldamoafo/Downloads/jeopardy/app/node_modules/@mui/material/node/styles/ThemeProvider.js:16:3)
+
+            </system-err>
+        </testcase>
+        <testcase classname="tests/a11y.test.jsx" name="accessibility (axe) &gt; team play with a steal banner" time="0.812597875">
+            <system-err>
+Warning: An update to Transition inside a test was not wrapped in act(...).
+
+When testing, code that causes React state updates should be wrapped into act(...):
+
+act(() =&gt; {
+  /* fire events that update state */
+});
+/* assert on the output */
+
+This ensures that you&apos;re testing the behavior the user would see in the browser. Learn more at https://reactjs.org/link/wrap-tests-with-act
+    at Transition (/Users/geraldamoafo/Downloads/jeopardy/app/node_modules/react-transition-group/cjs/Transition.js:135:30)
+    at Fade (/Users/geraldamoafo/Downloads/jeopardy/app/node_modules/@mui/material/node/Fade/Fade.js:33:42)
+    at Backdrop (/Users/geraldamoafo/Downloads/jeopardy/app/node_modules/@mui/material/node/Backdrop/Backdrop.js:60:59)
+    at /Users/geraldamoafo/Downloads/jeopardy/app/node_modules/@emotion/react/dist/emotion-element-e8f4cc37.development.cjs.js:60:23
+    at div
+    at /Users/geraldamoafo/Downloads/jeopardy/app/node_modules/@emotion/react/dist/emotion-element-e8f4cc37.development.cjs.js:60:23
+    at Portal (/Users/geraldamoafo/Downloads/jeopardy/app/node_modules/@mui/material/node/Portal/Portal.js:32:5)
+    at Modal (/Users/geraldamoafo/Downloads/jeopardy/app/node_modules/@mui/material/node/Modal/Modal.js:89:59)
+    at /Users/geraldamoafo/Downloads/jeopardy/app/node_modules/@emotion/react/dist/emotion-element-e8f4cc37.development.cjs.js:60:23
+    at Dialog (/Users/geraldamoafo/Downloads/jeopardy/app/node_modules/@mui/material/node/Dialog/Dialog.js:201:59)
+    at QuestionDialog (/Users/geraldamoafo/Downloads/jeopardy/app/src/components/QuestionDialog.jsx:46:27)
+    at div
+    at /Users/geraldamoafo/Downloads/jeopardy/app/node_modules/@emotion/react/dist/emotion-element-e8f4cc37.development.cjs.js:60:23
+    at Box (/Users/geraldamoafo/Downloads/jeopardy/app/node_modules/@mui/system/createBox/createBox.js:27:41)
+    at Play (/Users/geraldamoafo/Downloads/jeopardy/app/src/screens/Play.jsx:223:39)
+    at RenderedRoute (/Users/geraldamoafo/Downloads/jeopardy/app/node_modules/react-router/dist/umd/react-router.development.js:535:7)
+    at Outlet (/Users/geraldamoafo/Downloads/jeopardy/app/node_modules/react-router/dist/umd/react-router.development.js:1182:28)
+    at main
+    at /Users/geraldamoafo/Downloads/jeopardy/app/node_modules/@emotion/react/dist/emotion-element-e8f4cc37.development.cjs.js:60:23
+    at Container (/Users/geraldamoafo/Downloads/jeopardy/app/node_modules/@mui/system/Container/createContainer.js:110:19)
+    at div
+    at /Users/geraldamoafo/Downloads/jeopardy/app/node_modules/@emotion/react/dist/emotion-element-e8f4cc37.development.cjs.js:60:23
+    at Box (/Users/geraldamoafo/Downloads/jeopardy/app/node_modules/@mui/system/createBox/createBox.js:27:41)
+    at Layout (/Users/geraldamoafo/Downloads/jeopardy/app/src/components/Layout.jsx:147:49)
+    at RenderedRoute (/Users/geraldamoafo/Downloads/jeopardy/app/node_modules/react-router/dist/umd/react-router.development.js:535:7)
+    at AppRoutes (/Users/geraldamoafo/Downloads/jeopardy/app/src/routes.jsx:83:32)
+    at Router (/Users/geraldamoafo/Downloads/jeopardy/app/node_modules/react-router/dist/umd/react-router.development.js:1203:17)
+    at MemoryRouter (/Users/geraldamoafo/Downloads/jeopardy/app/node_modules/react-router/dist/umd/react-router.development.js:1097:7)
+    at GameProvider (/Users/geraldamoafo/Downloads/jeopardy/app/src/game/GameContext.jsx:12:25)
+    at DefaultPropsProvider (/Users/geraldamoafo/Downloads/jeopardy/app/node_modules/@mui/system/DefaultPropsProvider/DefaultPropsProvider.js:17:3)
+    at RtlProvider (/Users/geraldamoafo/Downloads/jeopardy/app/node_modules/@mui/system/RtlProvider/index.js:15:3)
+    at ThemeProvider (/Users/geraldamoafo/Downloads/jeopardy/app/node_modules/@mui/private-theming/node/ThemeProvider/ThemeProvider.js:40:5)
+    at ThemeProvider (/Users/geraldamoafo/Downloads/jeopardy/app/node_modules/@mui/system/ThemeProvider/ThemeProvider.js:56:5)
+    at ThemeProviderNoVars (/Users/geraldamoafo/Downloads/jeopardy/app/node_modules/@mui/material/node/styles/ThemeProviderNoVars.js:15:10)
+    at ThemeProvider (/Users/geraldamoafo/Downloads/jeopardy/app/node_modules/@mui/material/node/styles/ThemeProvider.js:16:3)
+Warning: An update to Transition inside a test was not wrapped in act(...).
+
+When testing, code that causes React state updates should be wrapped into act(...):
+
+act(() =&gt; {
+  /* fire events that update state */
+});
+/* assert on the output */
+
+This ensures that you&apos;re testing the behavior the user would see in the browser. Learn more at https://reactjs.org/link/wrap-tests-with-act
+    at Transition (/Users/geraldamoafo/Downloads/jeopardy/app/node_modules/react-transition-group/cjs/Transition.js:135:30)
+    at Fade (/Users/geraldamoafo/Downloads/jeopardy/app/node_modules/@mui/material/node/Fade/Fade.js:33:42)
+    at FocusTrap (/Users/geraldamoafo/Downloads/jeopardy/app/node_modules/@mui/material/node/Unstable_TrapFocus/FocusTrap.js:85:5)
+    at div
+    at /Users/geraldamoafo/Downloads/jeopardy/app/node_modules/@emotion/react/dist/emotion-element-e8f4cc37.development.cjs.js:60:23
+    at Portal (/Users/geraldamoafo/Downloads/jeopardy/app/node_modules/@mui/material/node/Portal/Portal.js:32:5)
+    at Modal (/Users/geraldamoafo/Downloads/jeopardy/app/node_modules/@mui/material/node/Modal/Modal.js:89:59)
+    at /Users/geraldamoafo/Downloads/jeopardy/app/node_modules/@emotion/react/dist/emotion-element-e8f4cc37.development.cjs.js:60:23
+    at Dialog (/Users/geraldamoafo/Downloads/jeopardy/app/node_modules/@mui/material/node/Dialog/Dialog.js:201:59)
+    at QuestionDialog (/Users/geraldamoafo/Downloads/jeopardy/app/src/components/QuestionDialog.jsx:46:27)
+    at div
+    at /Users/geraldamoafo/Downloads/jeopardy/app/node_modules/@emotion/react/dist/emotion-element-e8f4cc37.development.cjs.js:60:23
+    at Box (/Users/geraldamoafo/Downloads/jeopardy/app/node_modules/@mui/system/createBox/createBox.js:27:41)
+    at Play (/Users/geraldamoafo/Downloads/jeopardy/app/src/screens/Play.jsx:223:39)
+    at RenderedRoute (/Users/geraldamoafo/Downloads/jeopardy/app/node_modules/react-router/dist/umd/react-router.development.js:535:7)
+    at Outlet (/Users/geraldamoafo/Downloads/jeopardy/app/node_modules/react-router/dist/umd/react-router.development.js:1182:28)
+    at main
+    at /Users/geraldamoafo/Downloads/jeopardy/app/node_modules/@emotion/react/dist/emotion-element-e8f4cc37.development.cjs.js:60:23
+    at Container (/Users/geraldamoafo/Downloads/jeopardy/app/node_modules/@mui/system/Container/createContainer.js:110:19)
+    at div
+    at /Users/geraldamoafo/Downloads/jeopardy/app/node_modules/@emotion/react/dist/emotion-element-e8f4cc37.development.cjs.js:60:23
+    at Box (/Users/geraldamoafo/Downloads/jeopardy/app/node_modules/@mui/system/createBox/createBox.js:27:41)
+    at Layout (/Users/geraldamoafo/Downloads/jeopardy/app/src/components/Layout.jsx:147:49)
+    at RenderedRoute (/Users/geraldamoafo/Downloads/jeopardy/app/node_modules/react-router/dist/umd/react-router.development.js:535:7)
+    at AppRoutes (/Users/geraldamoafo/Downloads/jeopardy/app/src/routes.jsx:83:32)
+    at Router (/Users/geraldamoafo/Downloads/jeopardy/app/node_modules/react-router/dist/umd/react-router.development.js:1203:17)
+    at MemoryRouter (/Users/geraldamoafo/Downloads/jeopardy/app/node_modules/react-router/dist/umd/react-router.development.js:1097:7)
+    at GameProvider (/Users/geraldamoafo/Downloads/jeopardy/app/src/game/GameContext.jsx:12:25)
+    at DefaultPropsProvider (/Users/geraldamoafo/Downloads/jeopardy/app/node_modules/@mui/system/DefaultPropsProvider/DefaultPropsProvider.js:17:3)
+    at RtlProvider (/Users/geraldamoafo/Downloads/jeopardy/app/node_modules/@mui/system/RtlProvider/index.js:15:3)
+    at ThemeProvider (/Users/geraldamoafo/Downloads/jeopardy/app/node_modules/@mui/private-theming/node/ThemeProvider/ThemeProvider.js:40:5)
+    at ThemeProvider (/Users/geraldamoafo/Downloads/jeopardy/app/node_modules/@mui/system/ThemeProvider/ThemeProvider.js:56:5)
+    at ThemeProviderNoVars (/Users/geraldamoafo/Downloads/jeopardy/app/node_modules/@mui/material/node/styles/ThemeProviderNoVars.js:15:10)
+    at ThemeProvider (/Users/geraldamoafo/Downloads/jeopardy/app/node_modules/@mui/material/node/styles/ThemeProvider.js:16:3)
+
+            </system-err>
+        </testcase>
+    </testsuite>
+    <testsuite name="tests/questions.test.js" timestamp="2026-12-02T22:43:07.820Z" hostname="Geralds-MacBook-Pro-2.local" tests="8" failures="0" errors="0" skipped="0" time="0.014146875">
+        <testcase classname="tests/questions.test.js" name="question bank integrity &gt; has exactly 36 questions: 4 categories x 3 difficulties x 3" time="0.001519125">
+        </testcase>
+        <testcase classname="tests/questions.test.js" name="question bank integrity &gt; every question has the required shape" time="0.005770167">
+        </testcase>
+        <testcase classname="tests/questions.test.js" name="question bank integrity &gt; ids are unique" time="0.000164958">
+        </testcase>
+        <testcase classname="tests/questions.test.js" name="question bank integrity &gt; options within a question are distinct and non-empty" time="0.000796541">
+        </testcase>
+        <testcase classname="tests/questions.test.js" name="question bank integrity &gt; the easy questions in the first column never have &quot;A&quot; as the answer (Selenium relies on it)" time="0.000291375">
+        </testcase>
+        <testcase classname="tests/questions.test.js" name="question bank integrity &gt; correct letters are varied across the bank" time="0.000136917">
+        </testcase>
+        <testcase classname="tests/questions.test.js" name="question bank integrity &gt; can fill the default board and every custom size and difficulty" time="0.000810166">
+        </testcase>
+        <testcase classname="tests/questions.test.js" name="question bank integrity &gt; no question text contains HTML" time="0.003643917">
+        </testcase>
+    </testsuite>
+    <testsuite name="tests/logic/board.test.js" timestamp="2026-12-02T22:43:07.820Z" hostname="Geralds-MacBook-Pro-2.local" tests="25" failures="0" errors="0" skipped="0" time="0.008443916">
+        <testcase classname="tests/logic/board.test.js" name="points and difficulty &gt; maps difficulty to points" time="0.001870416">
+        </testcase>
+        <testcase classname="tests/logic/board.test.js" name="points and difficulty &gt; mixed boards use easy, medium, hard by row" time="0.000453291">
+        </testcase>
+        <testcase classname="tests/logic/board.test.js" name="points and difficulty &gt; single-difficulty boards use that level on every row" time="0.000245333">
+        </testcase>
+        <testcase classname="tests/logic/board.test.js" name="points and difficulty &gt; counts tiles" time="0.000174542">
+        </testcase>
+        <testcase classname="tests/logic/board.test.js" name="default board &gt; is 4 categories x 3 rows = 12 tiles" time="0.000695875">
+        </testcase>
+        <testcase classname="tests/logic/board.test.js" name="default board &gt; rows are easy 100, medium 200, hard 300" time="0.000123583">
+        </testcase>
+        <testcase classname="tests/logic/board.test.js" name="default board &gt; each tile question matches its column category and row difficulty" time="0.000424709">
+        </testcase>
+        <testcase classname="tests/logic/board.test.js" name="default board &gt; tiles start open with 1-based coordinates" time="0.000373875">
+        </testcase>
+        <testcase classname="tests/logic/board.test.js" name="default board &gt; never repeats a question" time="0.000075584">
+        </testcase>
+        <testcase classname="tests/logic/board.test.js" name="default board &gt; is deterministic for a given random source" time="0.000360583">
+        </testcase>
+        <testcase classname="tests/logic/board.test.js" name="custom boards &gt; matches selected categories in the order given" time="0.000167917">
+        </testcase>
+        <testcase classname="tests/logic/board.test.js" name="custom boards &gt; supports every size from 2x1 to 4x3" time="0.000442208">
+        </testcase>
+        <testcase classname="tests/logic/board.test.js" name="custom boards &gt; single difficulty: every tile uses that level and its points" time="0.000320167">
+        </testcase>
+        <testcase classname="tests/logic/board.test.js" name="custom boards &gt; keeps the optional game name" time="0.00007">
+        </testcase>
+        <testcase classname="tests/logic/board.test.js" name="custom boards &gt; rejects categories [&quot;Events&quot;]" time="0.00020975">
+        </testcase>
+        <testcase classname="tests/logic/board.test.js" name="custom boards &gt; rejects categories [&quot;Events&quot;,&quot;Events&quot;]" time="0.000072667">
+        </testcase>
+        <testcase classname="tests/logic/board.test.js" name="custom boards &gt; rejects categories [&quot;Events&quot;,&quot;Sports&quot;]" time="0.000067208">
+        </testcase>
+        <testcase classname="tests/logic/board.test.js" name="custom boards &gt; rejects categories [&quot;Events&quot;,&quot;People&quot;,&quot;Places&quot;,&quot;Miscellaneous&quot;,&quot;Events&quot;]" time="0.000066291">
+        </testcase>
+        <testcase classname="tests/logic/board.test.js" name="custom boards &gt; rejects rows = 0" time="0.000211833">
+        </testcase>
+        <testcase classname="tests/logic/board.test.js" name="custom boards &gt; rejects rows = 4" time="0.000070041">
+        </testcase>
+        <testcase classname="tests/logic/board.test.js" name="custom boards &gt; rejects rows = 1.5" time="0.0000655">
+        </testcase>
+        <testcase classname="tests/logic/board.test.js" name="custom boards &gt; rejects rows = &quot;2&quot;" time="0.000061709">
+        </testcase>
+        <testcase classname="tests/logic/board.test.js" name="custom boards &gt; rejects an unknown difficulty" time="0.000078459">
+        </testcase>
+        <testcase classname="tests/logic/board.test.js" name="custom boards &gt; requires a question for every cell and names the missing one" time="0.000154958">
+        </testcase>
+        <testcase classname="tests/logic/board.test.js" name="custom boards &gt; a single-difficulty board needs enough questions at that level" time="0.0001095">
+        </testcase>
+    </testsuite>
+    <testsuite name="tests/logic/customGame.test.js" timestamp="2026-12-02T22:43:07.821Z" hostname="Geralds-MacBook-Pro-2.local" tests="5" failures="0" errors="0" skipped="0" time="0.005182417">
+        <testcase classname="tests/logic/customGame.test.js" name="custom game settings &gt; starts with all four categories, 3 rows, mixed difficulty" time="0.002215584">
+        </testcase>
+        <testcase classname="tests/logic/customGame.test.js" name="custom game settings &gt; describes the board size" time="0.000482041">
+        </testcase>
+        <testcase classname="tests/logic/customGame.test.js" name="custom game settings &gt; changing one setting keeps all the others" time="0.00047875">
+        </testcase>
+        <testcase classname="tests/logic/customGame.test.js" name="custom game settings &gt; toggling a category keeps the standard column order" time="0.000311125">
+        </testcase>
+        <testcase classname="tests/logic/customGame.test.js" name="custom game settings &gt; does not mutate the previous settings" time="0.000196291">
+        </testcase>
+    </testsuite>
+    <testsuite name="tests/logic/facts.test.js" timestamp="2026-12-02T22:43:07.822Z" hostname="Geralds-MacBook-Pro-2.local" tests="11" failures="0" errors="0" skipped="0" time="0.009748167">
+        <testcase classname="tests/logic/facts.test.js" name="fetchFact (Wikipedia REST summary, 3 second timeout, always resolves) &gt; uses a 3 second timeout" time="0.001093583">
+        </testcase>
+        <testcase classname="tests/logic/facts.test.js" name="fetchFact (Wikipedia REST summary, 3 second timeout, always resolves) &gt; builds the summary URL from the page title" time="0.000137583">
+        </testcase>
+        <testcase classname="tests/logic/facts.test.js" name="fetchFact (Wikipedia REST summary, 3 second timeout, always resolves) &gt; returns the extract on success" time="0.002544708">
+        </testcase>
+        <testcase classname="tests/logic/facts.test.js" name="fetchFact (Wikipedia REST summary, 3 second timeout, always resolves) &gt; uses the topic as the title and no link when the summary omits them" time="0.000169667">
+        </testcase>
+        <testcase classname="tests/logic/facts.test.js" name="fetchFact (Wikipedia REST summary, 3 second timeout, always resolves) &gt; falls back on an HTTP error" time="0.000546417">
+        </testcase>
+        <testcase classname="tests/logic/facts.test.js" name="fetchFact (Wikipedia REST summary, 3 second timeout, always resolves) &gt; falls back on a network error" time="0.000168334">
+        </testcase>
+        <testcase classname="tests/logic/facts.test.js" name="fetchFact (Wikipedia REST summary, 3 second timeout, always resolves) &gt; falls back when the response has no extract" time="0.000189542">
+        </testcase>
+        <testcase classname="tests/logic/facts.test.js" name="fetchFact (Wikipedia REST summary, 3 second timeout, always resolves) &gt; falls back on invalid JSON" time="0.000331917">
+        </testcase>
+        <testcase classname="tests/logic/facts.test.js" name="fetchFact (Wikipedia REST summary, 3 second timeout, always resolves) &gt; falls back after the timeout and aborts the request" time="0.002366625">
+        </testcase>
+        <testcase classname="tests/logic/facts.test.js" name="fetchFact (Wikipedia REST summary, 3 second timeout, always resolves) &gt; falls back without calling the network when there is no topic" time="0.00080925">
+        </testcase>
+        <testcase classname="tests/logic/facts.test.js" name="fetchFact (Wikipedia REST summary, 3 second timeout, always resolves) &gt; the fallback message keeps the player moving" time="0.000360125">
+        </testcase>
+    </testsuite>
+    <testsuite name="tests/logic/game.test.js" timestamp="2026-12-02T22:43:07.822Z" hostname="Geralds-MacBook-Pro-2.local" tests="48" failures="0" errors="0" skipped="0" time="0.016944334">
+        <testcase classname="tests/logic/game.test.js" name="newGame &gt; one player is solo mode" time="0.002648833">
+        </testcase>
+        <testcase classname="tests/logic/game.test.js" name="newGame &gt; two to four players is team mode" time="0.000220542">
+        </testcase>
+        <testcase classname="tests/logic/game.test.js" name="newGame &gt; rejects zero or five players" time="0.000297042">
+        </testcase>
+        <testcase classname="tests/logic/game.test.js" name="newGame &gt; does not mutate inputs" time="0.000719542">
+        </testcase>
+        <testcase classname="tests/logic/game.test.js" name="solo answers &gt; correct answer awards the tile points" time="0.000999584">
+        </testcase>
+        <testcase classname="tests/logic/game.test.js" name="solo answers &gt; wrong answer awards zero and reveals the right answer" time="0.000641666">
+        </testcase>
+        <testcase classname="tests/logic/game.test.js" name="solo answers &gt; wrong answers never subtract" time="0.00071975">
+        </testcase>
+        <testcase classname="tests/logic/game.test.js" name="solo answers &gt; accepts lower-case choices" time="0.000152917">
+        </testcase>
+        <testcase classname="tests/logic/game.test.js" name="solo answers &gt; marks the tile closed with its result and counts it" time="0.0001935">
+        </testcase>
+        <testcase classname="tests/logic/game.test.js" name="solo answers &gt; a closed tile can never be opened again" time="0.0002785">
+        </testcase>
+        <testcase classname="tests/logic/game.test.js" name="solo answers &gt; submitting with no open question is rejected" time="0.000194625">
+        </testcase>
+        <testcase classname="tests/logic/game.test.js" name="solo answers &gt; cannot answer the same question twice" time="0.000194209">
+        </testcase>
+        <testcase classname="tests/logic/game.test.js" name="solo answers &gt; cannot open a second tile while one is open" time="0.000138125">
+        </testcase>
+        <testcase classname="tests/logic/game.test.js" name="solo answers &gt; rejects invalid option &quot;E&quot; without using the turn" time="0.000190875">
+        </testcase>
+        <testcase classname="tests/logic/game.test.js" name="solo answers &gt; rejects invalid option &quot;&quot; without using the turn" time="0.000147709">
+        </testcase>
+        <testcase classname="tests/logic/game.test.js" name="solo answers &gt; rejects invalid option null without using the turn" time="0.000143167">
+        </testcase>
+        <testcase classname="tests/logic/game.test.js" name="solo answers &gt; rejects invalid option undefined without using the turn" time="0.000142708">
+        </testcase>
+        <testcase classname="tests/logic/game.test.js" name="solo answers &gt; rejects invalid option &quot;AB&quot; without using the turn" time="0.000367292">
+        </testcase>
+        <testcase classname="tests/logic/game.test.js" name="solo answers &gt; rejects invalid option 1 without using the turn" time="0.000145791">
+        </testcase>
+        <testcase classname="tests/logic/game.test.js" name="solo answers &gt; rejects an answer checked against the wrong question" time="0.000135125">
+        </testcase>
+        <testcase classname="tests/logic/game.test.js" name="solo answers &gt; rejects tile (0, 1)" time="0.000119042">
+        </testcase>
+        <testcase classname="tests/logic/game.test.js" name="solo answers &gt; rejects tile (4, 1)" time="0.000157">
+        </testcase>
+        <testcase classname="tests/logic/game.test.js" name="solo answers &gt; rejects tile (1, 0)" time="0.000098708">
+        </testcase>
+        <testcase classname="tests/logic/game.test.js" name="solo answers &gt; rejects tile (1, 5)" time="0.000093917">
+        </testcase>
+        <testcase classname="tests/logic/game.test.js" name="solo answers &gt; rejects tile (&quot;1&quot;, 1)" time="0.000091042">
+        </testcase>
+        <testcase classname="tests/logic/game.test.js" name="solo answers &gt; a perfect default game scores 2400 and finishes" time="0.000740583">
+        </testcase>
+        <testcase classname="tests/logic/game.test.js" name="solo answers &gt; is not finished until the last tile closes" time="0.000624583">
+        </testcase>
+        <testcase classname="tests/logic/game.test.js" name="solo answers &gt; no moves after the game ends" time="0.000160667">
+        </testcase>
+        <testcase classname="tests/logic/game.test.js" name="solo answers &gt; no answers after the game ends, even with a question open" time="0.000160042">
+        </testcase>
+        <testcase classname="tests/logic/game.test.js" name="solo answers &gt; opening a tile or ending the game never changes the score" time="0.000128041">
+        </testcase>
+        <testcase classname="tests/logic/game.test.js" name="team turns and stealing &gt; only the picker may open a tile" time="0.000121125">
+        </testcase>
+        <testcase classname="tests/logic/game.test.js" name="team turns and stealing &gt; currentTeam is the picker, then the answering team" time="0.000177792">
+        </testcase>
+        <testcase classname="tests/logic/game.test.js" name="team turns and stealing &gt; the picker answers first; others are out of turn" time="0.000131166">
+        </testcase>
+        <testcase classname="tests/logic/game.test.js" name="team turns and stealing &gt; a correct first answer closes the tile" time="0.000144791">
+        </testcase>
+        <testcase classname="tests/logic/game.test.js" name="team turns and stealing &gt; a wrong first answer hides the right answer and offers a steal" time="0.000174084">
+        </testcase>
+        <testcase classname="tests/logic/game.test.js" name="team turns and stealing &gt; a successful steal earns full points and closes the tile" time="0.00020375">
+        </testcase>
+        <testcase classname="tests/logic/game.test.js" name="team turns and stealing &gt; a failed steal passes to the next team in order" time="0.000271">
+        </testcase>
+        <testcase classname="tests/logic/game.test.js" name="team turns and stealing &gt; steal order wraps around from the picker" time="0.0002545">
+        </testcase>
+        <testcase classname="tests/logic/game.test.js" name="team turns and stealing &gt; answering out of turn during a steal is rejected" time="0.0002085">
+        </testcase>
+        <testcase classname="tests/logic/game.test.js" name="team turns and stealing &gt; when everyone is wrong the tile closes with no points and reveals the answer" time="0.000327583">
+        </testcase>
+        <testcase classname="tests/logic/game.test.js" name="team turns and stealing &gt; the picker rotates after every closed tile" time="0.000258792">
+        </testcase>
+        <testcase classname="tests/logic/game.test.js" name="team turns and stealing &gt; rotation follows the picker, not the team that stole" time="0.00015425">
+        </testcase>
+        <testcase classname="tests/logic/game.test.js" name="team turns and stealing &gt; reports the next picker when a tile closes" time="0.000392333">
+        </testcase>
+        <testcase classname="tests/logic/game.test.js" name="results &gt; solo results show score, completed count and total" time="0.000317917">
+        </testcase>
+        <testcase classname="tests/logic/game.test.js" name="results &gt; the highest team score wins" time="0.000231416">
+        </testcase>
+        <testcase classname="tests/logic/game.test.js" name="results &gt; equal top scores are a tie" time="0.000223917">
+        </testcase>
+        <testcase classname="tests/logic/game.test.js" name="results &gt; all zero is a tie between everyone" time="0.000255667">
+        </testcase>
+        <testcase classname="tests/logic/game.test.js" name="results &gt; exiting mid-question leaves that tile unanswered" time="0.000671666">
+        </testcase>
+    </testsuite>
+    <testsuite name="tests/logic/validation.test.js" timestamp="2026-12-02T22:43:07.824Z" hostname="Geralds-MacBook-Pro-2.local" tests="37" failures="0" errors="0" skipped="0" time="0.012368334">
+        <testcase classname="tests/logic/validation.test.js" name="validateName &gt; accepts 1 character" time="0.001578375">
+        </testcase>
+        <testcase classname="tests/logic/validation.test.js" name="validateName &gt; accepts exactly 20 characters" time="0.00090475">
+        </testcase>
+        <testcase classname="tests/logic/validation.test.js" name="validateName &gt; rejects 21 characters" time="0.001422584">
+        </testcase>
+        <testcase classname="tests/logic/validation.test.js" name="validateName &gt; rejects empty or missing &quot;&quot;" time="0.000113791">
+        </testcase>
+        <testcase classname="tests/logic/validation.test.js" name="validateName &gt; rejects empty or missing &quot;   &quot;" time="0.000072791">
+        </testcase>
+        <testcase classname="tests/logic/validation.test.js" name="validateName &gt; rejects empty or missing null" time="0.00006525">
+        </testcase>
+        <testcase classname="tests/logic/validation.test.js" name="validateName &gt; rejects empty or missing undefined" time="0.000121292">
+        </testcase>
+        <testcase classname="tests/logic/validation.test.js" name="validateName &gt; rejects empty or missing 42" time="0.000063167">
+        </testcase>
+        <testcase classname="tests/logic/validation.test.js" name="validateName &gt; trims outer spaces" time="0.000089875">
+        </testcase>
+        <testcase classname="tests/logic/validation.test.js" name="validateName &gt; accepts letters, digits, spaces and _ . &apos; -" time="0.000095792">
+        </testcase>
+        <testcase classname="tests/logic/validation.test.js" name="validateName &gt; rejects script text, symbols and emoji: &quot;&lt;script&gt;alert(1)&lt;/script&gt;&quot;" time="0.000077083">
+        </testcase>
+        <testcase classname="tests/logic/validation.test.js" name="validateName &gt; rejects script text, symbols and emoji: &quot;&lt;b&gt;&quot;" time="0.0015375">
+        </testcase>
+        <testcase classname="tests/logic/validation.test.js" name="validateName &gt; rejects script text, symbols and emoji: &quot;a&amp;b&quot;" time="0.000518916">
+        </testcase>
+        <testcase classname="tests/logic/validation.test.js" name="validateName &gt; rejects script text, symbols and emoji: &quot;x@y&quot;" time="0.000076334">
+        </testcase>
+        <testcase classname="tests/logic/validation.test.js" name="validateName &gt; rejects script text, symbols and emoji: &quot;semi;colon&quot;" time="0.000491209">
+        </testcase>
+        <testcase classname="tests/logic/validation.test.js" name="validateName &gt; rejects script text, symbols and emoji: &quot;slash/&quot;" time="0.000102542">
+        </testcase>
+        <testcase classname="tests/logic/validation.test.js" name="validateName &gt; rejects script text, symbols and emoji: &quot;team🔥&quot;" time="0.001081541">
+        </testcase>
+        <testcase classname="tests/logic/validation.test.js" name="validateName &gt; rejects script text, symbols and emoji: &quot;tab\there&quot;" time="0.000259">
+        </testcase>
+        <testcase classname="tests/logic/validation.test.js" name="validateName &gt; rejects names on the blocklist, including disguised ones" time="0.000227083">
+        </testcase>
+        <testcase classname="tests/logic/validation.test.js" name="validateName &gt; does not block innocent names that merely contain short fragments" time="0.00016325">
+        </testcase>
+        <testcase classname="tests/logic/validation.test.js" name="validateName &gt; every error explains how to fix it" time="0.000205459">
+        </testcase>
+        <testcase classname="tests/logic/validation.test.js" name="validateTeamNames &gt; accepts 2 distinct teams" time="0.00021025">
+        </testcase>
+        <testcase classname="tests/logic/validation.test.js" name="validateTeamNames &gt; accepts 3 distinct teams" time="0.000085916">
+        </testcase>
+        <testcase classname="tests/logic/validation.test.js" name="validateTeamNames &gt; accepts 4 distinct teams" time="0.000145667">
+        </testcase>
+        <testcase classname="tests/logic/validation.test.js" name="validateTeamNames &gt; rejects 1 teams" time="0.000098792">
+        </testcase>
+        <testcase classname="tests/logic/validation.test.js" name="validateTeamNames &gt; rejects 5 teams" time="0.000061959">
+        </testcase>
+        <testcase classname="tests/logic/validation.test.js" name="validateTeamNames &gt; rejects duplicates, ignoring case and outer spaces, and points at the repeat" time="0.000184041">
+        </testcase>
+        <testcase classname="tests/logic/validation.test.js" name="validateTeamNames &gt; reports each invalid team by position" time="0.000087666">
+        </testcase>
+        <testcase classname="tests/logic/validation.test.js" name="validateTeamNames &gt; returns trimmed names" time="0.000072">
+        </testcase>
+        <testcase classname="tests/logic/validation.test.js" name="validateGameName (optional, up to 50 characters) &gt; empty is fine" time="0.00009425">
+        </testcase>
+        <testcase classname="tests/logic/validation.test.js" name="validateGameName (optional, up to 50 characters) &gt; accepts 50 and rejects 51 characters" time="0.000094334">
+        </testcase>
+        <testcase classname="tests/logic/validation.test.js" name="validateGameName (optional, up to 50 characters) &gt; applies the same character and blocklist rules" time="0.000090292">
+        </testcase>
+        <testcase classname="tests/logic/validation.test.js" name="validateCustomSettings &gt; accepts valid settings" time="0.000145458">
+        </testcase>
+        <testcase classname="tests/logic/validation.test.js" name="validateCustomSettings &gt; requires 2 to 4 categories" time="0.000095667">
+        </testcase>
+        <testcase classname="tests/logic/validation.test.js" name="validateCustomSettings &gt; requires 1 to 3 rows" time="0.00010875">
+        </testcase>
+        <testcase classname="tests/logic/validation.test.js" name="validateCustomSettings &gt; requires a known difficulty" time="0.000122209">
+        </testcase>
+        <testcase classname="tests/logic/validation.test.js" name="validateCustomSettings &gt; checks the game name" time="0.000063">
+        </testcase>
+    </testsuite>
+    <testsuite name="tests/screens/create.test.jsx" timestamp="2026-12-02T22:43:07.826Z" hostname="Geralds-MacBook-Pro-2.local" tests="7" failures="0" errors="0" skipped="0" time="3.499449833">
+        <testcase classname="tests/screens/create.test.jsx" name="Journey 4: Create Your Own &gt; has categories, difficulty, board size, game name and preview on one screen" time="0.704429917">
+            <system-err>
+⚠️ React Router Future Flag Warning: React Router will begin wrapping state updates in `React.startTransition` in v7. You can use the `v7_startTransition` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/future#v7_starttransition.
+⚠️ React Router Future Flag Warning: Relative route resolution within Splat routes is changing in v7. You can use the `v7_relativeSplatPath` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/future#v7_relativesplatpath.
+
+            </system-err>
+        </testcase>
+        <testcase classname="tests/screens/create.test.jsx" name="Journey 4: Create Your Own &gt; the preview updates live and changing one setting keeps the others" time="0.7187845">
+        </testcase>
+        <testcase classname="tests/screens/create.test.jsx" name="Journey 4: Create Your Own &gt; needs at least 2 categories and a valid name before starting" time="0.32211475">
+        </testcase>
+        <testcase classname="tests/screens/create.test.jsx" name="Journey 4: Create Your Own &gt; rejects a game name over 50 characters or with symbols" time="0.470793958">
+        </testcase>
+        <testcase classname="tests/screens/create.test.jsx" name="Journey 4: Create Your Own &gt; confirms the settings, then shows a board that matches them exactly" time="0.736579167">
+        </testcase>
+        <testcase classname="tests/screens/create.test.jsx" name="Journey 4: Create Your Own &gt; Change settings in the confirm step keeps every selection" time="0.447452">
+        </testcase>
+        <testcase classname="tests/screens/create.test.jsx" name="Journey 4: Create Your Own &gt; Cancel returns Home" time="0.097776792">
+        </testcase>
+    </testsuite>
+    <testsuite name="tests/screens/edgeCases.test.jsx" timestamp="2026-12-02T22:43:07.827Z" hostname="Geralds-MacBook-Pro-2.local" tests="3" failures="0" errors="0" skipped="0" time="1.329846666">
+        <testcase classname="tests/screens/edgeCases.test.jsx" name="edge cases from control-flow analysis &gt; QuestionDialog: if the answer cannot be submitted, it says so and keeps the question open" time="0.380728917">
+        </testcase>
+        <testcase classname="tests/screens/edgeCases.test.jsx" name="edge cases from control-flow analysis &gt; Results: Return Home clears the finished game and goes Home" time="0.926676791">
+            <system-err>
+⚠️ React Router Future Flag Warning: React Router will begin wrapping state updates in `React.startTransition` in v7. You can use the `v7_startTransition` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/future#v7_starttransition.
+⚠️ React Router Future Flag Warning: Relative route resolution within Splat routes is changing in v7. You can use the `v7_relativeSplatPath` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/future#v7_relativesplatpath.
+
+            </system-err>
+        </testcase>
+        <testcase classname="tests/screens/edgeCases.test.jsx" name="edge cases from control-flow analysis &gt; useGame outside its provider fails loudly instead of misbehaving" time="0.02138725">
+        </testcase>
+    </testsuite>
+    <testsuite name="tests/screens/help.test.jsx" timestamp="2026-12-02T22:43:07.827Z" hostname="Geralds-MacBook-Pro-2.local" tests="2" failures="0" errors="0" skipped="0" time="0.211565625">
+        <testcase classname="tests/screens/help.test.jsx" name="How to Play &gt; explains rules, scoring, stealing, online play and what is saved" time="0.111720541">
+            <system-err>
+⚠️ React Router Future Flag Warning: React Router will begin wrapping state updates in `React.startTransition` in v7. You can use the `v7_startTransition` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/future#v7_starttransition.
+⚠️ React Router Future Flag Warning: Relative route resolution within Splat routes is changing in v7. You can use the `v7_relativeSplatPath` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/future#v7_relativesplatpath.
+
+            </system-err>
+        </testcase>
+        <testcase classname="tests/screens/help.test.jsx" name="How to Play &gt; is reachable from the nav and has a heading for each section" time="0.079837042">
+        </testcase>
+    </testsuite>
+    <testsuite name="tests/screens/solo.test.jsx" timestamp="2026-12-02T22:43:07.827Z" hostname="Geralds-MacBook-Pro-2.local" tests="20" failures="0" errors="0" skipped="0" time="5.975180167">
+        <testcase classname="tests/screens/solo.test.jsx" name="Journey 1: solo setup &gt; shows a username field, Back, Cancel, Start and the refresh note" time="0.383149542">
+            <system-err>
+⚠️ React Router Future Flag Warning: React Router will begin wrapping state updates in `React.startTransition` in v7. You can use the `v7_startTransition` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/future#v7_starttransition.
+⚠️ React Router Future Flag Warning: Relative route resolution within Splat routes is changing in v7. You can use the `v7_relativeSplatPath` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/future#v7_relativesplatpath.
+
+            </system-err>
+        </testcase>
+        <testcase classname="tests/screens/solo.test.jsx" name="Journey 1: solo setup &gt; rejects &quot;&quot; with a message that says how to fix it" time="0.267762">
+        </testcase>
+        <testcase classname="tests/screens/solo.test.jsx" name="Journey 1: solo setup &gt; rejects &quot;aaaaaaaaaaaaaaaaaaaaa&quot; with a message that says how to fix it" time="0.317236542">
+        </testcase>
+        <testcase classname="tests/screens/solo.test.jsx" name="Journey 1: solo setup &gt; rejects &quot;&lt;script&gt;&quot; with a message that says how to fix it" time="0.171013542">
+        </testcase>
+        <testcase classname="tests/screens/solo.test.jsx" name="Journey 1: solo setup &gt; rejects &quot;damn&quot; with a message that says how to fix it" time="0.157302709">
+        </testcase>
+        <testcase classname="tests/screens/solo.test.jsx" name="Journey 1: solo setup &gt; clears the error when the name is edited" time="0.11071525">
+        </testcase>
+        <testcase classname="tests/screens/solo.test.jsx" name="Journey 1: solo setup &gt; pressing Enter in the name field starts the game" time="0.150743792">
+        </testcase>
+        <testcase classname="tests/screens/solo.test.jsx" name="Journey 1: solo setup &gt; Start shows the default 4 x 3 board with score 0" time="0.168337042">
+        </testcase>
+        <testcase classname="tests/screens/solo.test.jsx" name="Journey 1: solo setup &gt; Cancel returns Home" time="0.098626917">
+        </testcase>
+        <testcase classname="tests/screens/solo.test.jsx" name="Journey 2: question, feedback, score &gt; a tile opens a multiple-choice question; Submit is disabled until an option is chosen" time="0.444372375">
+        </testcase>
+        <testcase classname="tests/screens/solo.test.jsx" name="Journey 2: question, feedback, score &gt; a correct answer shows Correct with the points, updates the score and closes the tile" time="0.400040875">
+        </testcase>
+        <testcase classname="tests/screens/solo.test.jsx" name="Journey 2: question, feedback, score &gt; a wrong answer shows Incorrect with the right answer and 0 points" time="0.279798042">
+        </testcase>
+        <testcase classname="tests/screens/solo.test.jsx" name="Journey 2: question, feedback, score &gt; feedback is announced through a live region" time="0.224093375">
+        </testcase>
+        <testcase classname="tests/screens/solo.test.jsx" name="Journey 2: question, feedback, score &gt; Exit Game asks for confirmation; Keep playing stays on the board" time="0.175287167">
+        </testcase>
+        <testcase classname="tests/screens/solo.test.jsx" name="Journey 2: question, feedback, score &gt; Exit Game is available inside the question and confirming shows results" time="0.400885167">
+        </testcase>
+        <testcase classname="tests/screens/solo.test.jsx" name="Journey 2: question, feedback, score &gt; opening /play without a game goes Home with a reset notice" time="0.025515333">
+        </testcase>
+        <testcase classname="tests/screens/solo.test.jsx" name="Journey 5: results &gt; the game ends after the last tile and shows score, count and an explanation" time="1.833654">
+        </testcase>
+        <testcase classname="tests/screens/solo.test.jsx" name="Journey 5: results &gt; Play Again starts a fresh board with the same player" time="0.186650083">
+        </testcase>
+        <testcase classname="tests/screens/solo.test.jsx" name="Journey 5: results &gt; Return Home and New Game leave the results screen" time="0.161643333">
+        </testcase>
+        <testcase classname="tests/screens/solo.test.jsx" name="Journey 5: results &gt; opening /results without a game goes Home" time="0.017078084">
+        </testcase>
+    </testsuite>
+    <testsuite name="tests/screens/team.test.jsx" timestamp="2026-12-02T22:43:07.828Z" hostname="Geralds-MacBook-Pro-2.local" tests="10" failures="0" errors="0" skipped="0" time="5.762122375">
+        <testcase classname="tests/screens/team.test.jsx" name="Journey 3: team setup &gt; shows 2 team names by default, the online note, Back and Cancel" time="0.457243542">
+            <system-err>
+⚠️ React Router Future Flag Warning: React Router will begin wrapping state updates in `React.startTransition` in v7. You can use the `v7_startTransition` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/future#v7_starttransition.
+⚠️ React Router Future Flag Warning: Relative route resolution within Splat routes is changing in v7. You can use the `v7_relativeSplatPath` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/future#v7_relativesplatpath.
+
+            </system-err>
+        </testcase>
+        <testcase classname="tests/screens/team.test.jsx" name="Journey 3: team setup &gt; can add up to 4 teams" time="0.298140542">
+        </testcase>
+        <testcase classname="tests/screens/team.test.jsx" name="Journey 3: team setup &gt; rejects duplicate team names and points at the repeat" time="0.334687792">
+        </testcase>
+        <testcase classname="tests/screens/team.test.jsx" name="Journey 3: team setup &gt; rejects empty and invalid team names" time="0.245666583">
+        </testcase>
+        <testcase classname="tests/screens/team.test.jsx" name="Journey 3: pass-and-play &gt; shows team scores and whose turn it is to pick" time="0.358391208">
+        </testcase>
+        <testcase classname="tests/screens/team.test.jsx" name="Journey 3: pass-and-play &gt; a wrong first answer hides the answer and shows the steal banner for the next team" time="0.737463042">
+        </testcase>
+        <testcase classname="tests/screens/team.test.jsx" name="Journey 3: pass-and-play &gt; a successful steal earns full points and the picker rotates" time="0.50031175">
+        </testcase>
+        <testcase classname="tests/screens/team.test.jsx" name="Journey 3: pass-and-play &gt; when every team misses, the answer is revealed and nobody scores" time="0.351142875">
+        </testcase>
+        <testcase classname="tests/screens/team.test.jsx" name="Journey 3: pass-and-play &gt; a full team game ends on results with the winner" time="2.244846167">
+        </testcase>
+        <testcase classname="tests/screens/team.test.jsx" name="Journey 3: pass-and-play &gt; equal scores are shown as a tie" time="0.23313275">
+        </testcase>
+    </testsuite>
+</testsuites>

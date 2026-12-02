@@ -156,6 +156,12 @@ describe('solo answers', () => {
     expectRuleError(() => openTile(endGame(solo()), 0, 1, 1), 'game_over');
   });
 
+  it('no answers after the game ends, even with a question open', () => {
+    const s = openTile(solo(), 0, 1, 1);
+    const ended = { ...endGame(s), active: s.active }; // a stale open question must still be refused
+    expectRuleError(() => submitAnswer(ended, 0, 'B', questionAt(s, 1, 1)), 'game_over');
+  });
+
   it('opening a tile or ending the game never changes the score', () => {
     const s = endGame(openTile(solo(), 0, 3, 4));
     expect(s.teams[0].score).toBe(0);

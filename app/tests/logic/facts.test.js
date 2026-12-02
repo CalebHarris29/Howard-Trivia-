@@ -35,6 +35,16 @@ describe('fetchFact (Wikipedia REST summary, 3 second timeout, always resolves)'
     );
   });
 
+  it('uses the topic as the title and no link when the summary omits them', async () => {
+    const fetchImpl = vi.fn(async () => okResponse({ extract: 'Some text.' }));
+    expect(await fetchFact('Howard University', { fetchImpl })).toEqual({
+      status: 'ok',
+      title: 'Howard University',
+      text: 'Some text.',
+      url: null,
+    });
+  });
+
   it('falls back on an HTTP error', async () => {
     const fetchImpl = vi.fn(async () => ({ ok: false, status: 404, json: async () => ({}) }));
     expect(await fetchFact('Nope', { fetchImpl })).toMatchObject({ status: 'fallback' });
