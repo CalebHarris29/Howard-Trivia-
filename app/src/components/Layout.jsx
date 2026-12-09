@@ -142,7 +142,13 @@ export function Layout() {
           </Typography>
           {compact ? (
             <>
-              <IconButton color="inherit" aria-label={strings.nav.openMenu} onClick={() => setOpen(true)} edge="end">
+              <IconButton
+                color="inherit"
+                aria-label={strings.nav.openMenu}
+                data-testid="mobile-menu"
+                onClick={() => setOpen(true)}
+                edge="end"
+              >
                 <svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true">
                   <path d="M4 7h16M4 12h16M4 17h16" stroke="currentColor" strokeWidth="2" strokeLinecap="round" />
                 </svg>

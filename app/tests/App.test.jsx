@@ -1,4 +1,4 @@
-import { render, screen } from '@testing-library/react';
+import { render, screen, waitFor } from '@testing-library/react';
 import userEvent from '@testing-library/user-event';
 import { App } from '../src/App';
 import { ErrorBoundary } from '../src/components/ErrorBoundary';
@@ -40,6 +40,33 @@ describe('app shell', () => {
     renderRoute('/');
     await userEvent.click(screen.getByTestId('nav-login'));
     expect(screen.getByTestId('login')).toHaveTextContent(/coming soon/i);
+  });
+
+  it('mobile nav opens, navigates, and closes', async () => {
+    const matchMedia = vi.fn().mockImplementation((query) => ({
+      matches: true,
+      media: query,
+      onchange: null,
+      addListener: vi.fn(),
+      removeListener: vi.fn(),
+      addEventListener: vi.fn(),
+      removeEventListener: vi.fn(),
+      dispatchEvent: vi.fn(),
+    }));
+    vi.stubGlobal('matchMedia', matchMedia);
+
+    try {
+      renderRoute('/');
+      const user = userEvent.setup();
+      await user.click(screen.getByRole('button', { name: 'Open menu' }));
+      await user.click(await screen.findByTestId('nav-help'));
+
+      expect(screen.getByTestId('how-to-play')).toBeInTheDocument();
+      await waitFor(() => expect(screen.queryByTestId('nav-help')).not.toBeInTheDocument());
+      expect(screen.getByRole('button', { name: 'Open menu' })).toBeInTheDocument();
+    } finally {
+      vi.unstubAllGlobals();
+    }
   });
 
   it('unknown pages show Not found with a way home', async () => {
