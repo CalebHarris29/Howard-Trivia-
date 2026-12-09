@@ -6,6 +6,7 @@ Skipped unless BASE_URL is set, e.g.
 data-testid contract (do not rename; add new ids here when you add controls):
     home                        Home page container
     nav-solo, nav-team, nav-create, nav-login, nav-help    top navigation
+    mobile-menu                 button that opens the compact navigation
     breadcrumb                  breadcrumb trail (every page)
     setup-name                  username <input> (solo setup)
     setup-start                 Start button
@@ -183,6 +184,16 @@ class ShellTests(E2ETestCase):
                 )
                 self.assertLessEqual(overflow, 0)
         self.driver.set_window_size(1280, 900)
+
+    def test_mobile_navigation_menu_opens_and_navigates(self):
+        self.driver.set_window_size(360, 900)
+        try:
+            self.open()
+            self.by_testid("mobile-menu").click()
+            self.by_testid("nav-help").click()
+            self.by_testid("how-to-play")
+        finally:
+            self.driver.set_window_size(1280, 900)
 
 
 class SoloJourneyTests(E2ETestCase):

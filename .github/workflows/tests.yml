@@ -3,7 +3,7 @@ name: tests
 on:
   pull_request:
   push:
-    branches: [main, "feature/**"]
+    branches: [Main, main, Caleb-Updates, "feature/**"]
 
 jobs:
   tests:
